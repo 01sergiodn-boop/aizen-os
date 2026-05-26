@@ -1,0 +1,39 @@
+{
+  "name": "aizen-os",
+  "version": "1.0.0",
+  "description": "AIZEN - Artificial General Intelligence Operating System",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "mobile": "cd mobile && expo start",
+    "web": "cd web && npm run dev",
+    "test": "jest",
+    "deploy": "node scripts/deploy.js"
+  },
+  "keywords": ["AGI", "Auto-Programming", "Multi-Agent", "Voice-AI"],
+  "author": "01sergiodn-boop",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "redis": "^4.6.0",
+    "pg": "^8.10.0",
+    "ws": "^8.14.0",
+    "elevenlabs": "^0.2.0",
+    "pinecone-client": "^1.1.0",
+    "anthropic": "^0.9.0",
+    "multer": "^1.4.5-lts.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.1.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0",
+    "@babel/preset-env": "^7.23.0"
+  }
+}
