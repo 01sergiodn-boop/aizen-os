@@ -1,0 +1,3 @@
+web: node backend/server.js
+worker: node backend/services/monitoring.js
+scheduler: node scripts/scheduler.js

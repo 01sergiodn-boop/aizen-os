@@ -1,0 +1,111 @@
+.reprogrammer-panel {
+  max-width: 100%;
+}
+
+.reprogrammer-panel h2 {
+  margin-bottom: 20px;
+  color: #00D9FF;
+  letter-spacing: 1px;
+}
+
+.reprogrammer-section {
+  margin-bottom: 20px;
+}
+
+.reprogrammer-section label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #00D9FF;
+}
+
+textarea {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid #00D9FF;
+  border-radius: 6px;
+  padding: 12px;
+  color: #00D9FF;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #00FF88;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.generate-btn {
+  background: #00FF88;
+  color: #000;
+  border: none;
+  padding: 12px 30px;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.generate-btn:hover {
+  background: #00D9FF;
+  transform: scale(1.05);
+}
+
+.generate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.code-output {
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid #00D9FF;
+  border-radius: 6px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.code-output h3 {
+  color: #00D9FF;
+  margin-bottom: 15px;
+}
+
+.code-output pre {
+  background: #0a1a2e;
+  border-left: 3px solid #00FF88;
+  padding: 15px;
+  border-radius: 4px;
+  overflow-x: auto;
+  max-height: 400px;
+}
+
+.code-output code {
+  color: #00FF88;
+  font-size: 12px;
+  font-family: 'Courier New', monospace;
+}
+
+.deploy-btn {
+  background: #FF0055;
+  color: #FFF;
+  border: none;
+  padding: 10px 25px;
+  margin-top: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+
+.deploy-btn:hover {
+  background: #FF3377;
+  transform: scale(1.05);
+}

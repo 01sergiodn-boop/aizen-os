@@ -1,0 +1,62 @@
+.agents-container h2 {
+  margin-bottom: 20px;
+  color: #00D9FF;
+  letter-spacing: 1px;
+}
+
+.agents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.agent-card {
+  border-left: 4px solid;
+  background: rgba(0, 217, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.agent-idle {
+  border-left-color: #00FF88;
+}
+
+.agent-executing {
+  border-left-color: #FFD700;
+}
+
+.agent-error {
+  border-left-color: #FF0055;
+}
+
+.agent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.agent-header h3 {
+  color: #00D9FF;
+  margin: 0;
+}
+
+.agent-status {
+  font-size: 11px;
+  padding: 4px 8px;
+  background: rgba(0, 217, 255, 0.2);
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.agent-details {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.6;
+}
+
+.agent-details p {
+  margin: 4px 0;
+}

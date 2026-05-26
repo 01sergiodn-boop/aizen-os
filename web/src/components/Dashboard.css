@@ -1,0 +1,17 @@
+.dashboard-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  display: grid;
+  gap: 30px;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 24px;
+  color: #00D9FF;
+  letter-spacing: 2px;
+}

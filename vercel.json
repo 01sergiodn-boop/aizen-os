@@ -1,0 +1,13 @@
+{
+  "name": "aizen-os",
+  "description": "Artificial General Intelligence Operating System",
+  "version": "1.0.0",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "NODE_ENV": "production",
+    "DATABASE_URL": "@database_url",
+    "ANTHROPIC_API_KEY": "@anthropic_api_key",
+    "JWT_SECRET": "@jwt_secret"
+  }
+}
